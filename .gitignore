@@ -11,5 +11,5 @@ package.json
 manual/package-lock.json
 ~$$*
 manual/test.mmd
-
+manual/source/diagrams
 manual/test.svg

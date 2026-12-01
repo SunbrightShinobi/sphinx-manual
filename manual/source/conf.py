@@ -15,6 +15,9 @@ def setup(app):
 
 def setup_latex_images(app):
     """Setup image handling for LaTeX builds"""
+    LaTeXBuilder.supported_image_types = [
+    'application/pdf', 'image/png', 'image/jpeg'
+    ]
     if app.builder.name == 'latex':
         # Ensure PDF versions of SVG diagrams exist
         diagrams_dir = Path(app.confdir) / '_static' / 'diagrams'
@@ -71,9 +74,9 @@ html_context.update({
 
 docType = 'Sphinx Manual'
 docType_short = 'EWI'
-author = "Josh Johnson <joshua.johnson3@outlook.com>"
+author = "Josh Johnson <josh.johnson@galaxyforestlabs.xyz>"
 company = "Galaxy Forest Labs"
-address = r"Galaxy Forest Labs\\ PO Box 239\\ Sunbright, TN 37872"
+address = r"Galaxy Forest Labs\\ 46 Pottershop Hill Rd\\ Nancy, KY 42544"
 copyright = f"{datetime.now().year}, Galaxy Forest Labs"
 
 companyProject = 'project'
