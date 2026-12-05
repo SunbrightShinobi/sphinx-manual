@@ -4,3 +4,4 @@ build/
 *.pyc
 *.lnk
 *.stackdump
+_static/diagrams/

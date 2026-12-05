@@ -16,7 +16,7 @@ SCRIPTSDIR    = ./source/scripts
 GITHUBDIR     = ../docs
 SPHINX_TEMPLATES = us_dod
 TEMPLATE_FOLDER = design_doc
-CONFIGS_SRCDIR = sku
+CONFIGS_SRCDIR = templates
 
 # Put it first so that "make" without argument is like "make help".
 help:
@@ -139,6 +139,8 @@ epub3: links _drawio_svg
 
 _drawio_svg:
 	@echo "Converting DrawIO files to SVG..."
+	@[ -L $(COMMONDIR)/_static ] || rm -rf $(COMMONDIR)/_static
+	@ln -snf ../../common/_static							$(COMMONDIR)/_static
 	@mkdir -p source/_static/diagrams/
 	@for f in ../shared/diagrams/*.drawio; do \
 		basename=$$(basename "$$f" .drawio); \
@@ -156,6 +158,8 @@ _drawio_svg:
 
 _drawio_pdf:
 	@echo "Converting DrawIO files to PDF..."
+	@[ -L $(COMMONDIR)/_static ] || rm -rf $(COMMONDIR)/_static
+	@ln -snf ../../common/_static							$(COMMONDIR)/_static
 	@mkdir -p source/_static/diagrams/
 	@for f in ../shared/diagrams/*.drawio; do \
 		basename=$$(basename "$$f" .drawio); \
