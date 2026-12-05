@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 <link rel="index" title="Index" href="../../../../../genindex.html"><link rel="search" title="Search" href="../../../../../search.html"><link rel="next" title="1.3.3.5. Specialized Directives" href="specialized.html"><link rel="prev" title="1.3.3.3. Tables Directives" href="table.html">
 
-    <!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+    <!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
         <title>1.3.3.4. Code or Literal Directives - My Project 1.0.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../../../../../_static/styles/furo.css?v=7bdb33bb" />
@@ -412,59 +412,59 @@ You can also include variables like {{ release }}</pre>
 <div class="code-block-caption"><span class="caption-number">Code 1.2 </span><span class="caption-text">install.ps1</span><a class="headerlink" href="#install-ps1" title="Link to this code">¶</a></div>
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span><span class="hll"><span class="linenos"> 1</span>param(
 </span><span class="hll"><span class="linenos"> 2</span>[parameter(Mandatory=$false)][string]$user = $env:UserName.ToLower(),
-</span><span class="linenos"> 3</span>[parameter(Mandatory=$true)][string]$email = &quot;username@domain.com&quot;
+</span><span class="linenos"> 3</span>[parameter(Mandatory=$true)][string]$email = "username@domain.com"
 <span class="linenos"> 4</span>)
 <span class="linenos"> 5</span>
 <span class="linenos"> 6</span>Start-Transcript -path C:\TEMP\install-wsl.log -append
 <span class="linenos"> 7</span>
 <span class="linenos"> 8</span># Set distro name
 <span class="linenos"> 9</span>$wslDistro = (Get-ChildItem -Path .\Alpine*.exe).Name
-<span class="linenos">10</span>$distroName = $wslDistro.Split(&#39;.&#39;)[0]
-<span class="linenos">11</span>$wslPath = &quot;C:\Users\$user\.wsl\$distroName&quot;
-<span class="linenos">12</span>$TargetFile = &quot;$wslPath\$wslDistro&quot;
-<span class="linenos">13</span>$ShortcutFile = &quot;C:\Users\$user\Desktop\$distroName WSL.lnk&quot;
+<span class="linenos">10</span>$distroName = $wslDistro.Split('.')[0]
+<span class="linenos">11</span>$wslPath = "C:\Users\$user\.wsl\$distroName"
+<span class="linenos">12</span>$TargetFile = "$wslPath\$wslDistro"
+<span class="linenos">13</span>$ShortcutFile = "C:\Users\$user\Desktop\$distroName WSL.lnk"
 <span class="linenos">14</span>
 <span class="linenos">15</span># Uninstall previous WSL distro if present
 <span class="linenos">16</span>If (Test-Path $wslPath) {
-<span class="linenos">17</span>    Write-Host -ForegroundColor Yellow (&quot;`nUninstalling previous Windows Subsystem for Linux (WSL), $distroName Linux&quot;)
-<span class="linenos">18</span>    Start-Process $wslPath\$wslDistro -ArgumentList &quot;clean&quot; -NoNewWindow -Wait
+<span class="linenos">17</span>    Write-Host -ForegroundColor Yellow ("`nUninstalling previous Windows Subsystem for Linux (WSL), $distroName Linux")
+<span class="linenos">18</span>    Start-Process $wslPath\$wslDistro -ArgumentList "clean" -NoNewWindow -Wait
 <span class="linenos">19</span>    Get-ChildItem -Path $wslPath -Recurse | Remove-Item -force -recurse
 <span class="linenos">20</span>    Remove-Item -Force $wslPath
 <span class="linenos">21</span>    Remove-Item -Force $ShortcutFile
-<span class="linenos">22</span>    Write-Host -ForegroundColor Yellow (&quot;`nPrevious Windows Subsystem for Linux (WSL), $distroName Linux FOUND and REMOVED.&quot;)
+<span class="linenos">22</span>    Write-Host -ForegroundColor Yellow ("`nPrevious Windows Subsystem for Linux (WSL), $distroName Linux FOUND and REMOVED.")
 <span class="linenos">23</span>}
 <span class="linenos">24</span>Else {
-<span class="linenos">25</span>    Write-Host -ForegroundColor Yellow (&quot;`nPrevious Windows Subsystem for Linux (WSL), $distroName Linux NOT found.&quot;)
+<span class="linenos">25</span>    Write-Host -ForegroundColor Yellow ("`nPrevious Windows Subsystem for Linux (WSL), $distroName Linux NOT found.")
 <span class="linenos">26</span>}
 <span class="linenos">27</span>
 <span class="linenos">28</span># Install WSL Distro
-<span class="linenos">29</span>Write-Host -ForegroundColor Yellow (&quot;`nInstalling Windows Subsystem for Linux (WSL), $distroName Linux to $wslPath&quot;)
+<span class="linenos">29</span>Write-Host -ForegroundColor Yellow ("`nInstalling Windows Subsystem for Linux (WSL), $distroName Linux to $wslPath")
 <span class="linenos">30</span>Invoke-Command -ScriptBlock { Copy-Item -Recurse -Path .\ -Destination $args[0] -Force } -ArgumentList $wslPath
 <span class="linenos">31</span>
-<span class="linenos">32</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;install&quot; -NoNewWindow -Wait
-<span class="linenos">33</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run cd /usr/share/texmf-dist/tex/latex/acrotex; sudo latex acrotex.ins&quot; -NoNewWindow -Wait # would like to add this to makefile
-<span class="linenos">34</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run sudo mktexlsr&quot; -NoNewWindow -Wait # would like to add this to makefile
-<span class="linenos">35</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run sudo git config --system core.autocrlf false&quot;  -NoNewWindow -Wait
-<span class="linenos">36</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run sudo git config --system core.symlinks false&quot;  -NoNewWindow -Wait
-<span class="linenos">37</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run sudo git config --system rebase.autosquash true&quot; -NoNewWindow -Wait
-<span class="linenos">38</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run sudo git config --system lfs.activitytimeout 0&quot; -NoNewWindow -Wait
-<span class="linenos">39</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run sudo git config --system credential.helper &#39;cache --timeout 30000&#39;&quot; -NoNewWindow -Wait
-<span class="linenos">40</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run sudo git config --system color.diff false&quot; -NoNewWindow -Wait
-<span class="linenos">41</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run git lfs install&quot;  -NoNewWindow -Wait
-<span class="linenos">42</span>Write-Host -ForegroundColor Green (&quot;`nInstallation of Windows Subsystem for Linux (WSL), $distroName Linux is complete&quot;)
+<span class="linenos">32</span>Start-Process $wslPath\$wslDistro -ArgumentList "install" -NoNewWindow -Wait
+<span class="linenos">33</span>Start-Process $wslPath\$wslDistro -ArgumentList "run cd /usr/share/texmf-dist/tex/latex/acrotex; sudo latex acrotex.ins" -NoNewWindow -Wait # would like to add this to makefile
+<span class="linenos">34</span>Start-Process $wslPath\$wslDistro -ArgumentList "run sudo mktexlsr" -NoNewWindow -Wait # would like to add this to makefile
+<span class="linenos">35</span>Start-Process $wslPath\$wslDistro -ArgumentList "run sudo git config --system core.autocrlf false"  -NoNewWindow -Wait
+<span class="linenos">36</span>Start-Process $wslPath\$wslDistro -ArgumentList "run sudo git config --system core.symlinks false"  -NoNewWindow -Wait
+<span class="linenos">37</span>Start-Process $wslPath\$wslDistro -ArgumentList "run sudo git config --system rebase.autosquash true" -NoNewWindow -Wait
+<span class="linenos">38</span>Start-Process $wslPath\$wslDistro -ArgumentList "run sudo git config --system lfs.activitytimeout 0" -NoNewWindow -Wait
+<span class="linenos">39</span>Start-Process $wslPath\$wslDistro -ArgumentList "run sudo git config --system credential.helper 'cache --timeout 30000'" -NoNewWindow -Wait
+<span class="linenos">40</span>Start-Process $wslPath\$wslDistro -ArgumentList "run sudo git config --system color.diff false" -NoNewWindow -Wait
+<span class="linenos">41</span>Start-Process $wslPath\$wslDistro -ArgumentList "run git lfs install"  -NoNewWindow -Wait
+<span class="linenos">42</span>Write-Host -ForegroundColor Green ("`nInstallation of Windows Subsystem for Linux (WSL), $distroName Linux is complete")
 <span class="linenos">43</span>
 <span class="linenos">44</span># Configure user for WSL Distro
-<span class="linenos">45</span>Write-Host -ForegroundColor Yellow (&quot;`nConfiguring user:$user for Windows Subsystem for Linux (WSL), $distroName Linux&quot;)
-<span class="linenos">46</span>Write-Host -ForegroundColor Yellow (&quot;`nSet password for $user when prompted&quot;)
-<span class="linenos">47</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run adduser $user --shell bash --uid 1000&quot; -NoNewWindow -Wait
-<span class="linenos">48</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run echo &#39;$user ALL=(ALL) ALL&#39; &gt;&gt; /etc/sudoers&quot; -NoNewWindow -Wait
-<span class="linenos">49</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;config --default-uid 1000&quot; -NoNewWindow -Wait
-<span class="linenos">50</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run echo export PLANTUML=/usr/local/plantuml.jar &gt;&gt; ~/.bash_profile&quot;  -NoNewWindow -Wait # would like to add this to makefile
-<span class="linenos">51</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run echo neofetch &gt;&gt; ~/.bash_profile&quot;  -NoNewWindow -Wait # would like to add this to makefile
-<span class="linenos">52</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run echo from pprint import pprint &gt;&gt; ~/.pyrc&quot;  -NoNewWindow -Wait # would like to add this to makefile
-<span class="linenos">53</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run git config --global http.sslVerify false&quot;  -NoNewWindow -Wait
-<span class="linenos">54</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run git config --global user.name $user&quot;  -NoNewWindow -Wait
-<span class="linenos">55</span>Start-Process $wslPath\$wslDistro -ArgumentList &quot;run git config --global user.email &#39;$email&#39;&quot;  -NoNewWindow -Wait
+<span class="linenos">45</span>Write-Host -ForegroundColor Yellow ("`nConfiguring user:$user for Windows Subsystem for Linux (WSL), $distroName Linux")
+<span class="linenos">46</span>Write-Host -ForegroundColor Yellow ("`nSet password for $user when prompted")
+<span class="linenos">47</span>Start-Process $wslPath\$wslDistro -ArgumentList "run adduser $user --shell bash --uid 1000" -NoNewWindow -Wait
+<span class="linenos">48</span>Start-Process $wslPath\$wslDistro -ArgumentList "run echo '$user ALL=(ALL) ALL' &gt;&gt; /etc/sudoers" -NoNewWindow -Wait
+<span class="linenos">49</span>Start-Process $wslPath\$wslDistro -ArgumentList "config --default-uid 1000" -NoNewWindow -Wait
+<span class="linenos">50</span>Start-Process $wslPath\$wslDistro -ArgumentList "run echo export PLANTUML=/usr/local/plantuml.jar &gt;&gt; ~/.bash_profile"  -NoNewWindow -Wait # would like to add this to makefile
+<span class="linenos">51</span>Start-Process $wslPath\$wslDistro -ArgumentList "run echo neofetch &gt;&gt; ~/.bash_profile"  -NoNewWindow -Wait # would like to add this to makefile
+<span class="linenos">52</span>Start-Process $wslPath\$wslDistro -ArgumentList "run echo from pprint import pprint &gt;&gt; ~/.pyrc"  -NoNewWindow -Wait # would like to add this to makefile
+<span class="linenos">53</span>Start-Process $wslPath\$wslDistro -ArgumentList "run git config --global http.sslVerify false"  -NoNewWindow -Wait
+<span class="linenos">54</span>Start-Process $wslPath\$wslDistro -ArgumentList "run git config --global user.name $user"  -NoNewWindow -Wait
+<span class="linenos">55</span>Start-Process $wslPath\$wslDistro -ArgumentList "run git config --global user.email '$email'"  -NoNewWindow -Wait
 <span class="linenos">56</span>
 <span class="linenos">57</span># Create desktop shortcut for user
 <span class="linenos">58</span>$WScriptShell = New-Object -ComObject WScript.Shell
@@ -477,7 +477,7 @@ You can also include variables like {{ release }}</pre>
 <span class="linenos">65</span>Remove-Item -Force $wslPath\addWSLfeature.ps1
 <span class="linenos">66</span>Remove-Item -Force $wslPath\install.ps1
 <span class="linenos">67</span>
-<span class="linenos">68</span>Write-Host -ForegroundColor Green (&quot;`nUser Configuration of user:$user for Windows Subsystem for Linux (WSL), $distroName Linux is complete&quot;)
+<span class="linenos">68</span>Write-Host -ForegroundColor Green ("`nUser Configuration of user:$user for Windows Subsystem for Linux (WSL), $distroName Linux is complete")
 <span class="linenos">69</span>
 <span class="linenos">70</span>Stop-Transcript
 </pre></div>

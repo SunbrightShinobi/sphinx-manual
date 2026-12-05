@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 <link rel="index" title="Index" href="../../../../../../genindex.html"><link rel="search" title="Search" href="../../../../../../search.html"><link rel="next" title="1.3.3.9. Image &amp; Figure Directives" href="../drawio.html"><link rel="prev" title="1.3.3.7. Custom Directives (Not part of Sphinx baseline)" href="../custom.html">
 
-    <!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+    <!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
         <title>1.3.3.8. Sphinx Diagram Directives (PlantUML) - My Project 1.0.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../../../../../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../../../../../../_static/styles/furo.css?v=7bdb33bb" />
@@ -358,7 +358,7 @@ Alice &lt;- Bob: How are you?" style="width: 129.0px; height: 116.25px"/></a>
 
     @startuml
 
-    &#39;style options
+    'style options
     skinparam monochrome true
     skinparam circledCharacterRadius 0
     skinparam circledCharacterFontSize 0
@@ -442,7 +442,7 @@ salt
 <div class="code-block-caption"><span class="caption-number">Code 1.3 </span><span class="caption-text">plantuml_example05.uml</span><a class="headerlink" href="#id6" title="Link to this code">¶</a></div>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@startuml</span>
 
-<span class="s1">&#39;style options</span>
+<span class="s1">'style options</span>
 <span class="n">skinparam</span> <span class="n">monochrome</span> <span class="n">true</span>
 <span class="n">skinparam</span> <span class="n">circledCharacterRadius</span> <span class="mi">0</span>
 <span class="n">skinparam</span> <span class="n">circledCharacterFontSize</span> <span class="mi">0</span>
@@ -494,7 +494,7 @@ Car -- Person : &lt; owns
 <div class="code-block-caption"><span class="caption-number">Code 1.4 </span><span class="caption-text">plantuml_example06.uml</span><a class="headerlink" href="#id8" title="Link to this code">¶</a></div>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@startuml</span>
 
-<span class="s1">&#39;style options</span>
+<span class="s1">'style options</span>
 <span class="n">skinparam</span> <span class="n">monochrome</span> <span class="n">true</span>
 <span class="n">skinparam</span> <span class="n">circledCharacterRadius</span> <span class="mi">9</span>
 <span class="n">skinparam</span> <span class="n">circledCharacterFontSize</span> <span class="mi">8</span>
@@ -522,7 +522,7 @@ Car -- Person : &lt; owns
  <span class="n">departureTime</span> <span class="p">:</span> <span class="n">Date</span>
  <span class="p">}</span>
 
-<span class="n">package</span> <span class="s2">&quot;Classic Collections&quot;</span> <span class="p">{</span>
+<span class="n">package</span> <span class="s2">"Classic Collections"</span> <span class="p">{</span>
 
  <span class="n">abstract</span> <span class="k">class</span><span class="w"> </span><span class="nc">AbstractList</span>
  <span class="n">abstract</span> <span class="n">AbstractCollection</span>
@@ -552,7 +552,7 @@ Car -- Person : &lt; owns
 <span class="k">class</span><span class="w"> </span><span class="nc">Student</span> <span class="p">{</span>
 <span class="n">Name</span>
 <span class="p">}</span>
-<span class="n">Student</span> <span class="s2">&quot;0..*&quot;</span> <span class="o">--</span> <span class="s2">&quot;1..*&quot;</span> <span class="n">Course</span>
+<span class="n">Student</span> <span class="s2">"0..*"</span> <span class="o">--</span> <span class="s2">"1..*"</span> <span class="n">Course</span>
 <span class="p">(</span><span class="n">Student</span><span class="p">,</span> <span class="n">Course</span><span class="p">)</span> <span class="o">..</span> <span class="n">Enrollment</span>
 
 <span class="k">class</span><span class="w"> </span><span class="nc">Enrollment</span> <span class="p">{</span>
@@ -651,11 +651,11 @@ cancel()
 <div class="literal-block-wrapper docutils container" id="id10">
 <div class="code-block-caption"><span class="caption-number">Code 1.5 </span><span class="caption-text">plantuml_example07.uml</span><a class="headerlink" href="#id10" title="Link to this code">¶</a></div>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@startuml</span>
-<span class="n">actor</span> <span class="s2">&quot;Main Database&quot;</span> <span class="k">as</span> <span class="n">DB</span> <span class="o">&lt;&lt;</span> <span class="n">Application</span> <span class="o">&gt;&gt;</span>
+<span class="n">actor</span> <span class="s2">"Main Database"</span> <span class="k">as</span> <span class="n">DB</span> <span class="o">&lt;&lt;</span> <span class="n">Application</span> <span class="o">&gt;&gt;</span>
 
 <span class="n">note</span> <span class="n">left</span> <span class="n">of</span> <span class="n">DB</span>
   <span class="n">This</span> <span class="n">actor</span>
-  <span class="n">has</span> <span class="n">a</span> <span class="s2">&quot;name with spaces&quot;</span><span class="p">,</span>
+  <span class="n">has</span> <span class="n">a</span> <span class="s2">"name with spaces"</span><span class="p">,</span>
   <span class="n">an</span> <span class="n">alias</span>
   <span class="ow">and</span> <span class="n">a</span> <span class="n">stereotype</span>
 <span class="n">end</span> <span class="n">note</span>
@@ -676,17 +676,17 @@ cancel()
 
 <span class="n">Administrator</span> <span class="o">--&gt;</span> <span class="n">Config</span>
 
-<span class="n">note</span> <span class="s2">&quot;This note applies to</span><span class="se">\n</span><span class="s2">both actors.&quot;</span> <span class="k">as</span> <span class="n">MyNote</span>
+<span class="n">note</span> <span class="s2">"This note applies to</span><span class="se">\n</span><span class="s2">both actors."</span> <span class="k">as</span> <span class="n">MyNote</span>
 <span class="n">MyNote</span> <span class="o">..</span> <span class="n">Administrator</span>
 <span class="n">MyNote</span> <span class="o">..</span> <span class="n">SpecialisedUser</span>
 
-<span class="s1">&#39;  this is a text comment and won&#39;</span><span class="n">t</span> <span class="n">be</span> <span class="n">displayed</span>
+<span class="s1">'  this is a text comment and won'</span><span class="n">t</span> <span class="n">be</span> <span class="n">displayed</span>
 <span class="n">AnotherActor</span> <span class="o">---&gt;</span> <span class="p">(</span><span class="n">AnotherUseCase</span><span class="p">)</span>
 
-<span class="s1">&#39;  to increase the length of the edges, just add extras dashes, like this:</span>
+<span class="s1">'  to increase the length of the edges, just add extras dashes, like this:</span>
 <span class="n">ThirdActor</span> <span class="o">----&gt;</span> <span class="p">(</span><span class="n">LowerCase</span><span class="p">)</span>
 
-<span class="s1">&#39;  The direction of the edge can also be reversed, like this:</span>
+<span class="s1">'  The direction of the edge can also be reversed, like this:</span>
 <span class="p">(</span><span class="n">UpperCase</span><span class="p">)</span> <span class="o">&lt;----</span> <span class="n">FourthActor</span>
 
 <span class="nd">@enduml</span>
@@ -764,7 +764,7 @@ and rather long description;
 
 note right
  After this activity,
- are two &#39;if-then-else&#39; examples.
+ are two 'if-then-else' examples.
 end note
 
 if (do optional activity?) then (yes)
@@ -933,7 +933,7 @@ stop
 <span class="n">note</span> <span class="n">left</span> <span class="n">of</span> <span class="n">WrongState</span>
   <span class="n">This</span> <span class="n">state</span>
   <span class="ow">is</span> <span class="n">a</span> <span class="n">dead</span><span class="o">-</span><span class="n">end</span>
-  <span class="ow">and</span> <span class="n">shouldn</span><span class="s1">&#39;t</span>
+  <span class="ow">and</span> <span class="n">shouldn</span><span class="s1">'t</span>
   <span class="n">exist</span><span class="o">.</span>
 <span class="n">end</span> <span class="n">note</span>
 
@@ -1106,8 +1106,8 @@ and style
 <div class="code-block-caption"><span class="caption-number">Code 1.9 </span><span class="caption-text">plantuml_example11.uml</span><a class="headerlink" href="#id18" title="Link to this code">¶</a></div>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@startsalt</span>
 <span class="p">{</span>
-  <span class="n">Login</span>    <span class="o">|</span> <span class="s2">&quot;MyName   &quot;</span>
-  <span class="n">Password</span> <span class="o">|</span> <span class="s2">&quot;****     &quot;</span>
+  <span class="n">Login</span>    <span class="o">|</span> <span class="s2">"MyName   "</span>
+  <span class="n">Password</span> <span class="o">|</span> <span class="s2">"****     "</span>
   <span class="p">[</span><span class="n">Cancel</span><span class="p">]</span> <span class="o">|</span> <span class="p">[</span>  <span class="n">OK</span>   <span class="p">]</span>
 <span class="p">}</span>
 <span class="nd">@endsalt</span>

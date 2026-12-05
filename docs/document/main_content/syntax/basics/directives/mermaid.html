@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 <link rel="index" title="Index" href="../../../../../genindex.html"><link rel="search" title="Search" href="../../../../../search.html"><link rel="next" title="1.3.4. Linking" href="../linking.html"><link rel="prev" title="1.3.3.9. Image &amp; Figure Directives" href="drawio.html">
 
-    <!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+    <!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
         <title>1.3.3.10. Sphinx Diagram Directives (Mermaid Diagrams) - My Project 1.0.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../../../../../_static/styles/furo.css?v=7bdb33bb" />
@@ -275,14 +275,14 @@
 <li><p>Configure extension in ‘conf.py’ like shown below:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># sphinxcontrib.mermaid configuration settings</span>
 <span class="n">mermaid_enable</span> <span class="o">=</span> <span class="kc">True</span>
-<span class="n">mermaid_output_format</span> <span class="o">=</span> <span class="s2">&quot;raw&quot;</span>  <span class="c1"># svg, png, pdf</span>
-<span class="n">mermaid_latex_output_format</span> <span class="o">=</span> <span class="s2">&quot;pdf&quot;</span>  <span class="c1"># pdf is the only option for LaTeX</span>
+<span class="n">mermaid_output_format</span> <span class="o">=</span> <span class="s2">"raw"</span>  <span class="c1"># svg, png, pdf</span>
+<span class="n">mermaid_latex_output_format</span> <span class="o">=</span> <span class="s2">"pdf"</span>  <span class="c1"># pdf is the only option for LaTeX</span>
 <span class="n">mermaid_default_export_scale</span> <span class="o">=</span> <span class="mi">75</span>  <span class="c1"># Default scale for exported diagrams</span>
-<span class="n">mermaid_include_elk</span> <span class="o">=</span> <span class="s2">&quot;0.1.4&quot;</span> <span class="c1">#Include ELK for layout algorithms</span>
-<span class="n">mermaid_cmd</span> <span class="o">=</span> <span class="s2">&quot;npx mmdc&quot;</span>
+<span class="n">mermaid_include_elk</span> <span class="o">=</span> <span class="s2">"0.1.4"</span> <span class="c1">#Include ELK for layout algorithms</span>
+<span class="n">mermaid_cmd</span> <span class="o">=</span> <span class="s2">"npx mmdc"</span>
 <span class="n">mermaid_d3_zoom</span> <span class="o">=</span> <span class="kc">True</span>  <span class="c1"># Enable D3 zoom functionality for Mermaid diagrams</span>
-<span class="n">mermaid_dark_theme</span> <span class="o">=</span> <span class="s2">&quot;dark&quot;</span>
-<span class="n">mermaid_light_theme</span> <span class="o">=</span> <span class="s2">&quot;base&quot;</span>
+<span class="n">mermaid_dark_theme</span> <span class="o">=</span> <span class="s2">"dark"</span>
+<span class="n">mermaid_light_theme</span> <span class="o">=</span> <span class="s2">"base"</span>
 </pre></div>
 </div>
 </li>
@@ -472,12 +472,12 @@
     <span class="n">erDiagram</span>
         <span class="n">CUSTOMER</span> <span class="p">}</span><span class="o">|..|</span><span class="p">{</span> <span class="n">DELIVERY</span><span class="o">-</span><span class="n">ADDRESS</span> <span class="p">:</span> <span class="n">has</span>
         <span class="n">CUSTOMER</span> <span class="o">||--</span><span class="n">o</span><span class="p">{</span> <span class="n">ORDER</span> <span class="p">:</span> <span class="n">places</span>
-        <span class="n">CUSTOMER</span> <span class="o">||--</span><span class="n">o</span><span class="p">{</span> <span class="n">INVOICE</span> <span class="p">:</span> <span class="s2">&quot;liable for&quot;</span>
+        <span class="n">CUSTOMER</span> <span class="o">||--</span><span class="n">o</span><span class="p">{</span> <span class="n">INVOICE</span> <span class="p">:</span> <span class="s2">"liable for"</span>
         <span class="n">DELIVERY</span><span class="o">-</span><span class="n">ADDRESS</span> <span class="o">||--</span><span class="n">o</span><span class="p">{</span> <span class="n">ORDER</span> <span class="p">:</span> <span class="n">receives</span>
         <span class="n">INVOICE</span> <span class="o">||--|</span><span class="p">{</span> <span class="n">ORDER</span> <span class="p">:</span> <span class="n">covers</span>
         <span class="n">ORDER</span> <span class="o">||--|</span><span class="p">{</span> <span class="n">ORDER</span><span class="o">-</span><span class="n">ITEM</span> <span class="p">:</span> <span class="n">includes</span>
         <span class="n">PRODUCT</span><span class="o">-</span><span class="n">CATEGORY</span> <span class="o">||--|</span><span class="p">{</span> <span class="n">PRODUCT</span> <span class="p">:</span> <span class="n">contains</span>
-        <span class="n">PRODUCT</span> <span class="o">||--</span><span class="n">o</span><span class="p">{</span> <span class="n">ORDER</span><span class="o">-</span><span class="n">ITEM</span> <span class="p">:</span> <span class="s2">&quot;ordered in&quot;</span>
+        <span class="n">PRODUCT</span> <span class="o">||--</span><span class="n">o</span><span class="p">{</span> <span class="n">ORDER</span><span class="o">-</span><span class="n">ITEM</span> <span class="p">:</span> <span class="s2">"ordered in"</span>
 </pre></div>
 </div>
 <ul class="simple">
@@ -681,9 +681,9 @@
     <span class="p">:</span><span class="n">caption</span><span class="p">:</span> <span class="n">pie_chart_example</span>
 
     <span class="n">pie</span> <span class="n">title</span> <span class="n">Pets</span> <span class="n">adopted</span> <span class="n">by</span> <span class="n">volunteers</span>
-        <span class="s2">&quot;Dogs&quot;</span> <span class="p">:</span> <span class="mi">386</span>
-        <span class="s2">&quot;Cats&quot;</span> <span class="p">:</span> <span class="mi">85</span>
-        <span class="s2">&quot;Rats&quot;</span> <span class="p">:</span> <span class="mi">15</span>
+        <span class="s2">"Dogs"</span> <span class="p">:</span> <span class="mi">386</span>
+        <span class="s2">"Cats"</span> <span class="p">:</span> <span class="mi">85</span>
+        <span class="s2">"Rats"</span> <span class="p">:</span> <span class="mi">15</span>
 </pre></div>
 </div>
 <ul class="simple">
@@ -881,9 +881,9 @@ zenuml
     <span class="p">:</span><span class="n">caption</span><span class="p">:</span> <span class="n">xy_chart_example</span>
 
     <span class="n">xychart</span><span class="o">-</span><span class="n">beta</span>
-      <span class="n">title</span> <span class="s2">&quot;Sales Revenue&quot;</span>
+      <span class="n">title</span> <span class="s2">"Sales Revenue"</span>
       <span class="n">x</span><span class="o">-</span><span class="n">axis</span> <span class="p">[</span><span class="n">jan</span><span class="p">,</span> <span class="n">feb</span><span class="p">,</span> <span class="n">mar</span><span class="p">,</span> <span class="n">apr</span><span class="p">,</span> <span class="n">may</span><span class="p">,</span> <span class="n">jun</span><span class="p">,</span> <span class="n">jul</span><span class="p">,</span> <span class="n">aug</span><span class="p">,</span> <span class="n">sep</span><span class="p">,</span> <span class="nb">oct</span><span class="p">,</span> <span class="n">nov</span><span class="p">,</span> <span class="n">dec</span><span class="p">]</span>
-      <span class="n">y</span><span class="o">-</span><span class="n">axis</span> <span class="s2">&quot;Revenue (in $)&quot;</span> <span class="mi">4000</span> <span class="o">--&gt;</span> <span class="mi">11000</span>
+      <span class="n">y</span><span class="o">-</span><span class="n">axis</span> <span class="s2">"Revenue (in $)"</span> <span class="mi">4000</span> <span class="o">--&gt;</span> <span class="mi">11000</span>
       <span class="n">bar</span> <span class="p">[</span><span class="mi">5000</span><span class="p">,</span> <span class="mi">6000</span><span class="p">,</span> <span class="mi">7500</span><span class="p">,</span> <span class="mi">8200</span><span class="p">,</span> <span class="mi">9500</span><span class="p">,</span> <span class="mi">10500</span><span class="p">,</span> <span class="mi">11000</span><span class="p">,</span> <span class="mi">10200</span><span class="p">,</span> <span class="mi">9200</span><span class="p">,</span> <span class="mi">8500</span><span class="p">,</span> <span class="mi">7000</span><span class="p">,</span> <span class="mi">6000</span><span class="p">]</span>
       <span class="n">line</span> <span class="p">[</span><span class="mi">5000</span><span class="p">,</span> <span class="mi">6000</span><span class="p">,</span> <span class="mi">7500</span><span class="p">,</span> <span class="mi">8200</span><span class="p">,</span> <span class="mi">9500</span><span class="p">,</span> <span class="mi">10500</span><span class="p">,</span> <span class="mi">11000</span><span class="p">,</span> <span class="mi">10200</span><span class="p">,</span> <span class="mi">9200</span><span class="p">,</span> <span class="mi">8500</span><span class="p">,</span> <span class="mi">7000</span><span class="p">,</span> <span class="mi">6000</span><span class="p">]</span>
 </pre></div>
@@ -915,11 +915,11 @@ zenuml
 
     <span class="n">block</span><span class="o">-</span><span class="n">beta</span>
     <span class="n">columns</span> <span class="mi">1</span>
-      <span class="n">db</span><span class="p">((</span><span class="s2">&quot;DB&quot;</span><span class="p">))</span>
-      <span class="n">blockArrowId6</span><span class="o">&lt;</span><span class="p">[</span><span class="s2">&quot;&amp;nbsp;&amp;nbsp;&amp;nbsp;&quot;</span><span class="p">]</span><span class="o">&gt;</span><span class="p">(</span><span class="n">down</span><span class="p">)</span>
+      <span class="n">db</span><span class="p">((</span><span class="s2">"DB"</span><span class="p">))</span>
+      <span class="n">blockArrowId6</span><span class="o">&lt;</span><span class="p">[</span><span class="s2">"&amp;nbsp;&amp;nbsp;&amp;nbsp;"</span><span class="p">]</span><span class="o">&gt;</span><span class="p">(</span><span class="n">down</span><span class="p">)</span>
       <span class="n">block</span><span class="p">:</span><span class="n">ID</span>
         <span class="n">A</span>
-        <span class="n">B</span><span class="p">[</span><span class="s2">&quot;A wide one in the middle&quot;</span><span class="p">]</span>
+        <span class="n">B</span><span class="p">[</span><span class="s2">"A wide one in the middle"</span><span class="p">]</span>
         <span class="n">C</span>
       <span class="n">end</span>
       <span class="n">space</span>
@@ -963,26 +963,26 @@ columns 1
     <span class="p">:</span><span class="n">caption</span><span class="p">:</span> <span class="n">packet_example</span>
 
     <span class="o">---</span>
-    <span class="n">title</span><span class="p">:</span> <span class="s2">&quot;TCP Packet&quot;</span>
+    <span class="n">title</span><span class="p">:</span> <span class="s2">"TCP Packet"</span>
     <span class="o">---</span>
     <span class="n">packet</span><span class="o">-</span><span class="n">beta</span>
-    <span class="mi">0</span><span class="o">-</span><span class="mi">15</span><span class="p">:</span> <span class="s2">&quot;Source Port&quot;</span>
-    <span class="mi">16</span><span class="o">-</span><span class="mi">31</span><span class="p">:</span> <span class="s2">&quot;Destination Port&quot;</span>
-    <span class="mi">32</span><span class="o">-</span><span class="mi">63</span><span class="p">:</span> <span class="s2">&quot;Sequence Number&quot;</span>
-    <span class="mi">64</span><span class="o">-</span><span class="mi">95</span><span class="p">:</span> <span class="s2">&quot;Acknowledgment Number&quot;</span>
-    <span class="mi">96</span><span class="o">-</span><span class="mi">99</span><span class="p">:</span> <span class="s2">&quot;Data Offset&quot;</span>
-    <span class="mi">100</span><span class="o">-</span><span class="mi">105</span><span class="p">:</span> <span class="s2">&quot;Reserved&quot;</span>
-    <span class="mi">106</span><span class="p">:</span> <span class="s2">&quot;URG&quot;</span>
-    <span class="mi">107</span><span class="p">:</span> <span class="s2">&quot;ACK&quot;</span>
-    <span class="mi">108</span><span class="p">:</span> <span class="s2">&quot;PSH&quot;</span>
-    <span class="mi">109</span><span class="p">:</span> <span class="s2">&quot;RST&quot;</span>
-    <span class="mi">110</span><span class="p">:</span> <span class="s2">&quot;SYN&quot;</span>
-    <span class="mi">111</span><span class="p">:</span> <span class="s2">&quot;FIN&quot;</span>
-    <span class="mi">112</span><span class="o">-</span><span class="mi">127</span><span class="p">:</span> <span class="s2">&quot;Window&quot;</span>
-    <span class="mi">128</span><span class="o">-</span><span class="mi">143</span><span class="p">:</span> <span class="s2">&quot;Checksum&quot;</span>
-    <span class="mi">144</span><span class="o">-</span><span class="mi">159</span><span class="p">:</span> <span class="s2">&quot;Urgent Pointer&quot;</span>
-    <span class="mi">160</span><span class="o">-</span><span class="mi">191</span><span class="p">:</span> <span class="s2">&quot;(Options and Padding)&quot;</span>
-    <span class="mi">192</span><span class="o">-</span><span class="mi">255</span><span class="p">:</span> <span class="s2">&quot;Data (variable length)&quot;</span>
+    <span class="mi">0</span><span class="o">-</span><span class="mi">15</span><span class="p">:</span> <span class="s2">"Source Port"</span>
+    <span class="mi">16</span><span class="o">-</span><span class="mi">31</span><span class="p">:</span> <span class="s2">"Destination Port"</span>
+    <span class="mi">32</span><span class="o">-</span><span class="mi">63</span><span class="p">:</span> <span class="s2">"Sequence Number"</span>
+    <span class="mi">64</span><span class="o">-</span><span class="mi">95</span><span class="p">:</span> <span class="s2">"Acknowledgment Number"</span>
+    <span class="mi">96</span><span class="o">-</span><span class="mi">99</span><span class="p">:</span> <span class="s2">"Data Offset"</span>
+    <span class="mi">100</span><span class="o">-</span><span class="mi">105</span><span class="p">:</span> <span class="s2">"Reserved"</span>
+    <span class="mi">106</span><span class="p">:</span> <span class="s2">"URG"</span>
+    <span class="mi">107</span><span class="p">:</span> <span class="s2">"ACK"</span>
+    <span class="mi">108</span><span class="p">:</span> <span class="s2">"PSH"</span>
+    <span class="mi">109</span><span class="p">:</span> <span class="s2">"RST"</span>
+    <span class="mi">110</span><span class="p">:</span> <span class="s2">"SYN"</span>
+    <span class="mi">111</span><span class="p">:</span> <span class="s2">"FIN"</span>
+    <span class="mi">112</span><span class="o">-</span><span class="mi">127</span><span class="p">:</span> <span class="s2">"Window"</span>
+    <span class="mi">128</span><span class="o">-</span><span class="mi">143</span><span class="p">:</span> <span class="s2">"Checksum"</span>
+    <span class="mi">144</span><span class="o">-</span><span class="mi">159</span><span class="p">:</span> <span class="s2">"Urgent Pointer"</span>
+    <span class="mi">160</span><span class="o">-</span><span class="mi">191</span><span class="p">:</span> <span class="s2">"(Options and Padding)"</span>
+    <span class="mi">192</span><span class="o">-</span><span class="mi">255</span><span class="p">:</span> <span class="s2">"Data (variable length)"</span>
 </pre></div>
 </div>
 <ul>
@@ -1027,13 +1027,13 @@ packet-beta
     <span class="p">:</span><span class="n">caption</span><span class="p">:</span> <span class="n">treemap_example</span>
 
     <span class="n">treemap</span><span class="o">-</span><span class="n">beta</span>
-    <span class="s2">&quot;Section 1&quot;</span>
-        <span class="s2">&quot;Leaf 1.1&quot;</span><span class="p">:</span> <span class="mi">12</span>
-        <span class="s2">&quot;Section 1.2&quot;</span>
-        <span class="s2">&quot;Leaf 1.2.1&quot;</span><span class="p">:</span> <span class="mi">12</span>
-    <span class="s2">&quot;Section 2&quot;</span>
-        <span class="s2">&quot;Leaf 2.1&quot;</span><span class="p">:</span> <span class="mi">20</span>
-        <span class="s2">&quot;Leaf 2.2&quot;</span><span class="p">:</span> <span class="mi">25</span>
+    <span class="s2">"Section 1"</span>
+        <span class="s2">"Leaf 1.1"</span><span class="p">:</span> <span class="mi">12</span>
+        <span class="s2">"Section 1.2"</span>
+        <span class="s2">"Leaf 1.2.1"</span><span class="p">:</span> <span class="mi">12</span>
+    <span class="s2">"Section 2"</span>
+        <span class="s2">"Leaf 2.1"</span><span class="p">:</span> <span class="mi">20</span>
+        <span class="s2">"Leaf 2.2"</span><span class="p">:</span> <span class="mi">25</span>
 </pre></div>
 </div>
 <ul class="simple">

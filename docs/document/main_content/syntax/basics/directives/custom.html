@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 <link rel="index" title="Index" href="../../../../../genindex.html"><link rel="search" title="Search" href="../../../../../search.html"><link rel="next" title="1.3.3.8. Sphinx Diagram Directives (PlantUML)" href="plantuml/plantuml.html"><link rel="prev" title="1.3.3.6. Latex Directives" href="latexpdf.html">
 
-    <!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+    <!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
         <title>1.3.3.7. Custom Directives (Not part of Sphinx baseline) - My Project 1.0.0 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../../../../../_static/styles/furo.css?v=7bdb33bb" />
@@ -281,6 +281,36 @@
 </li>
 <li><p>Rendered (Git Changelog of this document):</p>
 <ul>
+<li><p><strong>Updated github pages</strong><span> by </span><em>Josh Johnson</em><span> at </span><em>2026-12-05 18:13:16</em></p></li>
+<li><p><strong>Fix latexpdf errors and quiet drawio D-Bus noise</strong><span> by </span><em>Josh Johnson</em><span> at </span><em>2026-12-05 18:08:17</em></p>
+<p>- Filter drawio’s Chromium D-Bus log lines under WSL and fail the
+  export loop if a diagram isn’t written.
+- Load ragged2e so tables using \RaggedRight compile.
+- Reference drawio_example.* so LaTeX picks the PDF and HTML the SVG.
+
+Co-Authored-By: Claude Opus 5.5 &lt;noreply&#64;anthropic.com&gt;</p>
+</li>
+<li><p><strong>```</strong><span> by </span><em>Josh Johnson</em><span> at </span><em>2026-12-01 18:00:18</em></p>
+<p>Establish common Sphinx documentation infrastructure
+
+- Sets up a reusable `common` directory containing core files, Sphinx templates, and scripts.
+- Standardizes build processes for HTML and LaTeX PDF outputs.
+- Provides specialized LaTeX document formats (Skydweller, US DoD) and utility functions for generation.
+- Includes default Sphinx configurations for various extensions and integrates Git status.
+```</p>
+</li>
+<li><p><strong>Remove common submodule</strong><span> by </span><em>Josh Johnson</em><span> at </span><em>2026-12-01 17:59:09</em></p></li>
+<li><p><strong>Improve LaTeX build compatibility and update contact details</strong><span> by </span><em>Josh Johnson</em><span> at </span><em>2026-12-01 06:05:21</em></p>
+<p>Explicitly define supported image types for Sphinx’s LaTeX builder to ensure consistent and robust PDF generation.
+Add the generated diagram output directory to .gitignore to prevent committing build artifacts.</p>
+</li>
+<li><p><strong>Introduce Kilo Data agent and refine documentation tooling</strong><span> by </span><em>Josh Johnson</em><span> at </span><em>2026-11-30 21:41:14</em></p>
+<p>- Adds a new Kilo agent definition (`data.md`) for notebook-first data analysis, providing detailed interaction guidelines.
+- Updates the Sphinx configuration to use the `sphinx.ext.mathjax` extension, improving mathematical rendering in the documentation.
+- Removes an unused symbolic link for diagrams (`manual/source/diagrams`) from the documentation source.</p>
+</li>
+<li><p><strong>Update tested output formats to include latexpdf</strong><span> by </span><em>Josh Johnson (SunbrightShinobi)</em><span> at </span><em>2026-10-30 21:06:24</em></p></li>
+<li><p><strong>Updated GitHub pages build</strong><span> by </span><em>Josh Johnson (SunbrightShinobi)</em><span> at </span><em>2026-10-30 21:01:39</em></p></li>
 <li><p><strong>Update Mermaid requirement diagram and release date format</strong><span> by </span><em>Josh Johnson (SunbrightShinobi)</em><span> at </span><em>2026-10-30 20:47:31</em></p>
 <p>- Resolves a rendering issue for the Mermaid requirement diagram example by updating its content to demonstrate more complete syntax, including `risk`, `verifymethod`, and `element` with `satisfies` relationships.
 - Adds a LaTeX page break after the diagram for improved formatting in PDF output.
@@ -290,14 +320,6 @@
 <p>Automated the `docReleaseDate` field in `conf.py` to use the current date.
 Renamed the GitHub Pages build command from `lgithunivehtml` to `github` in `getting_started.rst` for clarity and to correct a typo.</p>
 </li>
-<li><p><strong>Merge remote-tracking branch ‘origin/master’</strong><span> by </span><em>Josh Johnson (SunbrightShinobi)</em><span> at </span><em>2026-10-24 19:09:20</em></p></li>
-<li><p><strong>Removed blockdiag references</strong><span> by </span><em>Josh Johnson (SunbrightShinobi)</em><span> at </span><em>2026-10-24 19:04:29</em></p></li>
-<li><p><strong>Removed blockdiag references</strong><span> by </span><em>Josh Johnson (SunbrightShinobi)</em><span> at </span><em>2026-10-24 19:04:29</em></p></li>
-<li><p><strong>Made updates to github pages build 10ovt2026</strong><span> by </span><em>Josh Johnson (SunbrightShinobi)</em><span> at </span><em>2026-10-10 16:56:04</em></p></li>
-<li><p><strong>Merge remote-tracking branch ‘origin/master’</strong><span> by </span><em>Josh Johnson (SunbrightShinobi)</em><span> at </span><em>2026-10-10 16:53:06</em></p></li>
-<li><p><strong>Made updates to clean up and fixed some of the mermaid diagrams</strong><span> by </span><em>Josh Johnson (SunbrightShinobi)</em><span> at </span><em>2026-10-10 16:41:55</em></p></li>
-<li><p><strong>Made updates to clean up and fixed some of the mermaid diagrams</strong><span> by </span><em>Josh Johnson (SunbrightShinobi)</em><span> at </span><em>2026-10-10 16:41:55</em></p></li>
-<li><p><strong>Updating install steps</strong><span> by </span><em>SunbrightShinobi</em><span> at </span><em>2026-02-01 16:05:05</em></p></li>
 </ul>
 </li>
 </ul>

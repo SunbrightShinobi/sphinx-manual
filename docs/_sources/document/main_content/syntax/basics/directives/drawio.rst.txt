@@ -16,7 +16,7 @@ Image & Figure Directives
 
         .. code-block:: none
 
-            .. figure:: /_static/diagrams/drawio_example.svg
+            .. figure:: /_static/diagrams/drawio_example.*
                 :scale: 100
                 :alt: Draw.io Example
                 :align: center
@@ -25,7 +25,7 @@ Image & Figure Directives
 
     *   Rendered:
 
-        .. figure:: /_static/diagrams/drawio_example.svg
+        .. figure:: /_static/diagrams/drawio_example.*
             :scale: 100
             :alt: Drawio SVG Example
             :align: center
