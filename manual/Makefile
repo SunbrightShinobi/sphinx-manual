@@ -149,7 +149,9 @@ _drawio_svg:
 		--disable-software-rasterizer \
 		--no-sandbox \
 		--format svg \
-		-o "source/_static/diagrams/$$basename.svg"; \
+		-o "source/_static/diagrams/$$basename.svg" 2>&1 \
+		| grep -v 'dbus' || true; \
+		[ -s "source/_static/diagrams/$$basename.svg" ] || { echo "ERROR: drawio export failed for $$f"; exit 1; }; \
 	done
 
 _drawio_pdf:
@@ -164,6 +166,8 @@ _drawio_pdf:
 		--disable-software-rasterizer \
 		--no-sandbox \
 		--format pdf \
-		-o "source/_static/diagrams/$$basename.pdf"; \
+		-o "source/_static/diagrams/$$basename.pdf" 2>&1 \
+		| grep -v 'dbus' || true; \
+		[ -s "source/_static/diagrams/$$basename.pdf" ] || { echo "ERROR: drawio export failed for $$f"; exit 1; }; \
 	done
 

@@ -210,6 +210,7 @@ latex_elements = {
 ''',
     'extrapackages': r'''
 \usepackage{varwidth}
+\usepackage{ragged2e}
 \usepackage[toc,page]{appendix}
 \usepackage{graphicx}
 \usepackage{svg}
