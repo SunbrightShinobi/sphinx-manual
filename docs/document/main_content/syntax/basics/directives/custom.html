@@ -281,6 +281,13 @@
 </li>
 <li><p>Rendered (Git Changelog of this document):</p>
 <ul>
+<li><p><strong>Regenerate GitHub Pages output from Ubuntu 26.04</strong><span> by </span><em>Josh Johnson</em><span> at </span><em>2026-12-05 19:56:51</em></p>
+<p>Rebuilt docs/ with `make github` in the new Ubuntu-26.04 WSL
+environment. PlantUML images differ slightly in size because Java 25
+renders text metrics differently than Java 11 on Ubuntu 22.04.
+
+Co-Authored-By: Claude Opus 5.5 &lt;noreply&#64;anthropic.com&gt;</p>
+</li>
 <li><p><strong>Fix livehtml rebuild loop caused by broken symlinks</strong><span> by </span><em>Josh Johnson</em><span> at </span><em>2026-12-05 18:27:22</em></p>
 <p>- Create the source/_static symlink before the drawio targets make
   _static/diagrams, and remove a stale real directory left by earlier
@@ -322,7 +329,6 @@ Add the generated diagram output directory to .gitignore to prevent committing b
 - Updates the Sphinx configuration to use the `sphinx.ext.mathjax` extension, improving mathematical rendering in the documentation.
 - Removes an unused symbolic link for diagrams (`manual/source/diagrams`) from the documentation source.</p>
 </li>
-<li><p><strong>Update tested output formats to include latexpdf</strong><span> by </span><em>Josh Johnson (SunbrightShinobi)</em><span> at </span><em>2026-10-30 21:06:24</em></p></li>
 </ul>
 </li>
 </ul>
